@@ -5,6 +5,7 @@ import {test,expect} from '@playwright/test'
 test('Actions', async ({page})=>{
 
 await page.goto('https://testautomationpractice.blogspot.com/')
+//testing
 
 // const name = page.getByPlaceholder('Enter Name')
 
@@ -47,7 +48,6 @@ const indexex = [1,3,5]
 for(const i of indexex)
 
     await checkboxes[i].check()
-
 
 })
 

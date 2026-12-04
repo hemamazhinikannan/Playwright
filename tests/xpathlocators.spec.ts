@@ -23,8 +23,8 @@ await page.locator("//input[@id='small-searchterms']").fill('Hema')
 
 
 //self - we will never use it
-//parent
-//child
+//parent. ---     to get the immediate parent of a particular tag
+//child  --  to get the child of a particular tags
 //anchestor
 //descendent
 //following
